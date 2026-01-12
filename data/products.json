@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Modern Kumaş Kanepe",
+    "mainImage": "/products/1.webp",
+    "subImage": "/products/2.webp",
+    "subImage2": "/products/3.webp",
+    "subImage3": "/products/4.webp",
+    "subImage4": "/products/5.webp",
+    "price": 1500,
+    "rating": 4,
+    "reviewCount": 25,
+    "category": "Oturma Takımları",
+    "subCategory": "Kanepe",
+    "description": "Modern tasarımı ve dayanıklı kumaşıyla uzun süreli konfor sunan şık kanepe modeli."
+  },
+  {
+    "title": "Köşe Koltuk Takımı",
+    "mainImage": "/products/6.webp",
+    "subImage": "/products/7.webp",
+    "subImage2": "/products/8.webp",
+    "price": 3200,
+    "rating": 4,
+    "reviewCount": 25,
+    "category": "Oturma Takımları",
+    "subCategory": "Köşe Koltuk",
+    "description": "Geniş oturma alanı sunan, salonlar için ideal köşe koltuk takımı."
+  },
+  {
+    "title": "TV Ünitesi",
+    "mainImage": "/products/20.webp",
+    "subImage": "/products/21.jpg",
+    "price": 1700,
+    "rating": 4,
+    "reviewCount": 15,
+    "category": "Oturma Takımları",
+    "subCategory": "TV Ünitesi",
+    "description": "Modern çizgileri ve geniş depolama alanıyla salon dekorasyonunu tamamlar."
+  },
+  {
+    "title": "Orta Sehpa",
+    "mainImage": "/products/21.webp",
+    "subImage": "/products/22.webp",
+    "price": 850,
+    "rating": 4,
+    "reviewCount": 22,
+    "category": "Oturma Takımları",
+    "subCategory": "Sehpa",
+    "description": "Dayanıklı malzemesi ve şık tasarımıyla oturma alanları için ideal orta sehpa."
+  },
+  {
+    "title": "Ahşap Yemek Masası",
+    "mainImage": "/products/9.webp",
+    "subImage": "/products/10.webp",
+    "subImage2": "/products/11.webp",
+    "subImage3": "/products/12.webp",
+    "price": 2100,
+    "rating": 4,
+    "reviewCount": 25,
+    "category": "Masa Takımları",
+    "subCategory": "Yemek Masası",
+    "description": "Doğal ahşap dokusu ve sağlam yapısıyla uzun ömürlü yemek masası."
+  },
+  {
+    "title": "Yemek Odası Sandalyesi",
+    "mainImage": "/products/13.webp",
+    "subImage": "/products/14.webp",
+    "price": 650,
+    "rating": 4,
+    "reviewCount": 25,
+    "category": "Masa Takımları",
+    "subCategory": "Sandalye",
+    "description": "Ergonomik tasarımı ve konforlu oturumu ile yemek alanları için ideal sandalye."
+  },
+  {
+    "title": "Bahçe Salıncağı",
+    "mainImage": "/products/17.webp",
+    "subImage": "/products/18.jpg",
+    "price": 1900,
+    "rating": 4,
+    "reviewCount": 20,
+    "category": "Salıncak",
+    "subCategory": "Bahçe Salıncağı",
+    "description": "Bahçe ve teraslar için dayanıklı, konforlu salıncak modeli."
+  },
+  {
+    "title": "Bahçe Şezlongu",
+    "mainImage": "/products/15.webp",
+    "subImage": "/products/16.webp",
+    "price": 2800,
+    "rating": 4,
+    "reviewCount": 25,
+    "category": "Şezlong",
+    "subCategory": "Bahçe Şezlongu",
+    "description": "Güneşlenme alanları için ergonomik ve dayanıklı şezlong."
+  },
+  {
+    "title": "Bahçe Barbeküsü",
+    "mainImage": "/products/18.webp",
+    "subImage": "/products/19.webp",
+    "price": 4500,
+    "rating": 5,
+    "reviewCount": 30,
+    "category": "Barbekü",
+    "subCategory": "Kömürlü Barbekü",
+    "description": "Bahçe keyfini tamamlayan, dayanıklı ve pratik barbekü modeli."
+  }
+]
